@@ -16,19 +16,19 @@ export type Offer = {
 export const offers: Offer[] = [
   {
     id: 'estrellitas-6x7',
-    eyebrow: 'Luces y bengalas',
-    title: 'Lleva 6 estrellitas gigantes y te regalamos la séptima',
+    eyebrow: 'estrellitas',
+    title: 'Lleva 6 mini estrellitas y te regalamos la séptima',
     description:
-      'Aplica en Estrellitas tipo gigante Tiger Brand. Suficientes para repartir entre toda la familia la noche del 24.',
-    image: '/assets/item16.jpeg',
-    imageAlt: 'Cajas de Estrellitas tipo gigante Tiger Brand',
+      'Aplica en mini estrellitas. Suficientes para repartir entre toda la familia la noche del 24.',
+    image: '/assets/item27.jpeg',
+    imageAlt: 'Cajas de mini estrellitas',
     cta: 'Ver estrellitas',
     filter: 'luces',
   },
   {
     id: 'envio-gratis',
     eyebrow: 'Envío a domicilio',
-    title: 'Envío gratis en pedidos mayores a Q350',
+    title: 'Envío gratis en pedidos mayores a Q300',
     description:
       'Nuestro repartidor lleva tu pedido en moto hasta la puerta de tu casa. En pedidos menores el envío cuesta Q30.',
     image: '/assets/promo-envio-moto.svg',
@@ -36,15 +36,15 @@ export const offers: Offer[] = [
     cta: 'Armar mi pedido',
     filter: 'todos',
   },
-  {
-    id: 'combo-fiesta-familiar',
-    eyebrow: 'Combos',
-    title: 'Combo Fiesta Familiar: cinco productos por Q329',
-    description:
-      'Batería, volcán, truenos, bengalas y colita de ratón en un solo paquete. Comprados por separado suman Q365.55.',
-    image: '/assets/promo-combo-fiesta-familiar.jpeg',
-    imageAlt: 'Productos del Combo Fiesta Familiar',
-    cta: 'Ver combos',
-    filter: 'combos',
-  },
+  // {
+  //   id: 'combo-fiesta-familiar',
+  //   eyebrow: 'Combos',
+  //   title: 'Combo Fiesta Familiar: cinco productos por Q329',
+  //   description:
+  //     'Batería, volcán, truenos, bengalas y colita de ratón en un solo paquete. Comprados por separado suman Q374.10.',
+  //   image: '/assets/promo-combo-fiesta-familiar.jpeg',
+  //   imageAlt: 'Productos del Combo Fiesta Familiar',
+  //   cta: 'Ver combos',
+  //   filter: 'combos',
+  // },
 ]
