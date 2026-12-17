@@ -152,7 +152,7 @@ export const products: Product[] = [
     price: 15,
     cost: 10,
     image: '/assets/item12.jpeg',
-    category: 'lucesuce',
+    category: 'luces',
   },
   {
     id: 'super-tronadores',
