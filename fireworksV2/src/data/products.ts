@@ -40,7 +40,7 @@ export const products: Product[] = [
     description: '19 tiros con estallidos azules y dorados. Ideal para abrir el show.',
     price: 230,
     cost: 200,
-    image: '/assets/item1.jpeg',
+    image: './assets/item1.jpeg',
     category: 'baterias',
     badge: 'Más vendido',
   },
@@ -50,7 +50,7 @@ export const products: Product[] = [
   //   description: 'Mil colores con crackling final. Incluye dos volcancitos de regalo.',
   //   price: 164.75,
   //   cost: 108.73,
-  //   image: '/assets/item2.jpeg',
+  //   image: './assets/item2.jpeg',
   //   category: 'baterias',
   // },
   // {
@@ -59,7 +59,7 @@ export const products: Product[] = [
   //   description: 'Peonías rojas, moradas y rosadas que llenan el cielo por casi un minuto.',
   //   price: 212.25,
   //   cost: 125.23,
-  //   image: '/assets/item9.jpeg',
+  //   image: './assets/item9.jpeg',
   //   category: 'baterias',
   // },
   {
@@ -68,7 +68,7 @@ export const products: Product[] = [
     description: 'Batería de estallidos tipo peonía en verde, rojo y azul.',
     price: 230,
     cost: 200,
-    image: '/assets/item20.jpeg',
+    image: './assets/item20.jpeg',
     category: 'baterias',
     badge: 'Nuevo',
   },
@@ -78,7 +78,7 @@ export const products: Product[] = [
     description: 'Batería El Misil de 49 tiros.',
     price: 60,
     cost: 50,
-    image: '/assets/item24.jpeg',
+    image: './assets/item24.jpeg',
     category: 'baterias',
   },
   {
@@ -87,7 +87,7 @@ export const products: Product[] = [
     description: 'Caja de 24 volcancitos con luces verdes, rojas y supercrackling.',
     price: 40.00,
     cost: 30.00,
-    image: '/assets/item3.jpeg',
+    image: './assets/item3.jpeg',
     category: 'volcanes',
   },
   {
@@ -96,7 +96,7 @@ export const products: Product[] = [
     description: 'Fuente de chispas doradas que sube más de dos metros.',
     price: 25,
     cost: 20,
-    image: '/assets/item11.jpeg',
+    image: './assets/item11.jpeg',
     category: 'volcanes',
   },
   {
@@ -105,7 +105,7 @@ export const products: Product[] = [
     description: 'Fuente en forma de barril con lluvia de chispas de colores.',
     price: 25.00,
     cost: 20.00,
-    image: '/assets/item6.jpeg',
+    image: './assets/item6.jpeg',
     category: 'volcanes',
   },
   {
@@ -114,7 +114,7 @@ export const products: Product[] = [
     description: 'Fuente decorada con flores que suelta chispas plateadas y silbidos.',
     price: 20,
     cost: 15,
-    image: '/assets/item18.jpeg',
+    image: './assets/item18.jpeg',
     category: 'volcanes',
   },
   {
@@ -123,7 +123,7 @@ export const products: Product[] = [
     description: 'Tigre Brand, paquete con 6 cajitas de estrellitas',
     price: 25,
     cost: 20,
-    image: '/assets/item10.jpeg',
+    image: './assets/item10.jpeg',
     category: 'luces',
   },
   {
@@ -132,7 +132,7 @@ export const products: Product[] = [
     description: 'sobre de estrellitas gigantes, contiene 4 unidades cada sobre',
     price: 30,
     cost: 25,
-    image: '/assets/item16.jpeg',
+    image: './assets/item16.jpeg',
     category: 'luces',
     badge: 'Favorito',
   },
@@ -142,7 +142,7 @@ export const products: Product[] = [
     description: 'Sobre de estrellitas clásicas con 10 unidades',
     price: 5,
     cost: 2.5,
-    image: '/assets/item27.jpeg',
+    image: './assets/item27.jpeg',
     category: 'luces',
   },
   {
@@ -151,7 +151,7 @@ export const products: Product[] = [
     description: 'Bolsa surtida de fósforos que encienden con flama de color.',
     price: 15,
     cost: 10,
-    image: '/assets/item12.jpeg',
+    image: './assets/item12.jpeg',
     category: 'luces',
   },
   {
@@ -160,7 +160,7 @@ export const products: Product[] = [
     description: 'Caja T8500 de El Misil con truenos fuertes y secos.',
     price: 35,
     cost: 25,
-    image: '/assets/item4.jpeg',
+    image: './assets/item4.jpeg',
     category: 'truenos',
   },
   {
@@ -169,7 +169,7 @@ export const products: Product[] = [
     description: 'Caja individual de petardos que emiten chispas. contiene 50 unidades.',
     price: 40,
     cost: 30,
-    image: '/assets/item5.jpeg',
+    image: './assets/item5.jpeg',
     category: 'truenos',
   },
   {
@@ -178,7 +178,7 @@ export const products: Product[] = [
     description: 'Marca original guatemalteca con más de 45 años de tradición. con 10 metros de longitud.',
     price: 75,
     cost: 60.00,
-    image: '/assets/item23.jpeg',
+    image: './assets/item23.jpeg',
     category: 'truenos',
     badge: 'Tradicional',
   },
@@ -188,7 +188,7 @@ export const products: Product[] = [
     description: 'Marca original guatemalteca con más de 45 años de tradición. con 5 metros de longitud.',
     price: 40,
     cost: 30,
-    image: '/assets/item23.jpeg',
+    image: './assets/item23.jpeg',
     category: 'truenos',
     badge: 'Tradicional',
   },
@@ -198,7 +198,7 @@ export const products: Product[] = [
     description: 'Manojo de cohetes con vara que suben con silbido y truenan arriba. 8 unidades',
     price: 10,
     cost: 5,
-    image: '/assets/item17.jpeg',
+    image: './assets/item17.jpeg',
     category: 'cohetes',
   },
   {
@@ -207,7 +207,7 @@ export const products: Product[] = [
     description: 'Paquete de 12 unidades de 30 tiros',
     price: 70,
     cost: 60,
-    image: '/assets/item22.jpeg',
+    image: './assets/item22.jpeg',
     category: 'cohetes',
   },
   {
@@ -216,7 +216,7 @@ export const products: Product[] = [
     description: 'Paquete de 6 unidades de 80 tiros',
     price: 100,
     cost: 90,
-    image: '/assets/item25.jpeg',
+    image: './assets/item25.jpeg',
     category: 'cohetes',
   },
   {
@@ -225,7 +225,7 @@ export const products: Product[] = [
     description: 'Paquete de Mariposas voladoras. Giran y se elevan con un zumbido brillante.',
     price: 30,
     cost: 25,
-    image: '/assets/item15.jpeg',
+    image: './assets/item15.jpeg',
     category: 'cohetes',
   },
   {
@@ -234,7 +234,7 @@ export const products: Product[] = [
     description: 'Caja de 50 unidades que corren por el piso entre chispas.',
     price: 30,
     cost: 25,
-    image: '/assets/item8.jpeg',
+    image: './assets/item8.jpeg',
     category: 'infantiles',
   },
   {
@@ -243,7 +243,7 @@ export const products: Product[] = [
     description: 'Ruedas que giran en el suelo como una flor de luz. Caja de 12. unidades',
     price: 15,
     cost: 10,
-    image: '/assets/item14.jpeg',
+    image: './assets/item14.jpeg',
     category: 'infantiles',
   },
   {
@@ -252,7 +252,7 @@ export const products: Product[] = [
     description: 'Greatwall, 6 piezas de humo amarillo, azul, blanco y morado.',
     price: 15,
     cost: 10,
-    image: '/assets/item13.jpeg',
+    image: './assets/item13.jpeg',
     category: 'infantiles',
   },
   {
@@ -261,7 +261,7 @@ export const products: Product[] = [
     description: 'Bolsa surtida de chiltepitos pequeños para los más chicos de la casa. 100 unidades.',
     price: 15,
     cost: 10,
-    image: '/assets/item21.jpeg',
+    image: './assets/item21.jpeg',
     category: 'infantiles',
   },
   {
@@ -270,7 +270,7 @@ export const products: Product[] = [
     description: 'Paquete de 6 trompos que giran sobre el piso y cambian de color.',
     price: 20,
     cost: 15,
-    image: '/assets/trompos.png',
+    image: './assets/trompos.png',
     category: 'infantiles',
   },
   // Combo de ejemplo: precio con ~10% de descuento sobre la suma de sus productos (Q374.10).
@@ -281,7 +281,7 @@ export const products: Product[] = [
       '1 caja de Volcán Luminoso, 1 paquete de Chiltepitos de colores, 2 mini estrellitas, Rollo Toro Negro 5 metros',
     price: 105,
     cost: 75,
-    image: '/assets/combo-fiesta-familiar.jpeg',
+    image: './assets/combo-fiesta-familiar.jpeg',
     category: 'combos',
   },
     {
@@ -291,7 +291,7 @@ export const products: Product[] = [
       '1 Batería de Peonías multicolores. 2 Volcanes grandes de chispas doradas. 1 Paquete de estrellitas tipo gigante (4 unidades), 1 Rollo de truenos Toro Negro de 10 metros.',
     price: 385,
     cost: 325,
-    image: '/assets/combo-fiesta-familiar.jpeg',
+    image: './assets/combo-fiesta-familiar.jpeg',
     category: 'combos',
   },
 ]

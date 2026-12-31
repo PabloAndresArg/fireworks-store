@@ -20,7 +20,7 @@ export const offers: Offer[] = [
     title: 'Lleva 6 mini estrellitas y te regalamos la séptima',
     description:
       'Aplica en mini estrellitas. Suficientes para repartir entre toda la familia la noche del 24.',
-    image: '/assets/item27.jpeg',
+    image: './assets/item27.jpeg',
     imageAlt: 'Cajas de mini estrellitas',
     cta: 'Ver estrellitas',
     filter: 'luces',
@@ -31,7 +31,7 @@ export const offers: Offer[] = [
     title: 'Envío gratis en pedidos mayores a Q300',
     description:
       'Nuestro repartidor lleva tu pedido en moto hasta la puerta de tu casa. En pedidos menores el envío cuesta Q30.',
-    image: '/assets/promo-envio-moto.svg',
+    image: './assets/promo-envio-moto.svg',
     imageAlt: 'Ilustración de un repartidor en moto con la caja de CuetesYa',
     cta: 'Armar mi pedido',
     filter: 'todos',
@@ -42,7 +42,7 @@ export const offers: Offer[] = [
   //   title: 'Combo Fiesta Familiar: cinco productos por Q329',
   //   description:
   //     'Batería, volcán, truenos, bengalas y colita de ratón en un solo paquete. Comprados por separado suman Q374.10.',
-  //   image: '/assets/promo-combo-fiesta-familiar.jpeg',
+  //   image: './assets/promo-combo-fiesta-familiar.jpeg',
   //   imageAlt: 'Productos del Combo Fiesta Familiar',
   //   cta: 'Ver combos',
   //   filter: 'combos',

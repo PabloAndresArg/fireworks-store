@@ -52,9 +52,9 @@ export function Hero({ productCount }: HeroProps) {
       </div>
 
       <div ref={visualRef} className="hero-visual reveal" aria-hidden="true">
-        <img className="hero-img hero-img-a" src="/assets/item20.jpeg" alt="" />
-        <img className="hero-img hero-img-b" src="/assets/item1.jpeg" alt="" />
-        <img className="hero-img hero-img-c" src="/assets/item16.jpeg" alt="" />
+        <img className="hero-img hero-img-a" src="./assets/item20.jpeg" alt="" />
+        <img className="hero-img hero-img-b" src="./assets/item1.jpeg" alt="" />
+        <img className="hero-img hero-img-c" src="./assets/item16.jpeg" alt="" />
       </div>
     </section>
   )
